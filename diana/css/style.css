@@ -1,0 +1,67 @@
+.page2 {
+    height: 100vh;
+    width: 100%;
+}
+
+.page2 h1 {
+    font-size: 50px;
+    text-decoration: underline 10px rgb(196, 200, 255);
+    margin-left: 20px;
+    font-weight: 900;
+}
+
+.images {
+    height: 90%;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.pic1 {
+    height: 100%;
+    width: 23%;
+}
+
+.pic1 img {
+    height: 60%;
+    width: 90%;
+}
+
+.pic1 h1 {
+    font-size: 35px;
+    text-decoration: none;
+}
+
+.pic1 p {
+    font-size: 25px;
+}
+
+.pic2 {
+    height: 100%;
+    width: 23%;
+}
+
+.pic2 img {
+    height: 60%;
+    width: 90%;
+}
+
+.pic3 {
+    height: 100%;
+    width: 23%;
+}
+
+.pic3 img {
+    height: 60%;
+    width: 90%;
+}
+
+.pic4 {
+    height: 100%;
+    width: 23%;
+}
+
+.pic4 img {
+    height: 60%;
+    width: 90%;
+}
